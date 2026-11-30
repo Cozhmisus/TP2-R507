@@ -25,4 +25,4 @@ class ContactControllerTest extends WebTestCase
         ]);
         $this->assertResponseRedirects('/contact/success');
     }
-}
+}   
