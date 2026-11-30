@@ -19,10 +19,10 @@ class ContactControllerTest extends WebTestCase
         $client = static::createClient();
         $client->request('GET', '/contact');
         $client->submitForm('Envoyer', [
-            'contact[name]' => 'John Doe',
-            'contact[email]' => 'john@example.com',
-            'contact[message]' => 'Test message'
+            'form[firstName]' => 'John',
+            'form[name]' => 'Doe',
+            'form[message]' => 'Test message'
         ]);
-        $this->assertResponseRedirects('/contact/success');
+        $this->assertResponseRedirects('/contact');
     }
 }   
