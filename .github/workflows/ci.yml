@@ -70,4 +70,4 @@ jobs:
 
       - name: Security Check
         run: |
-          symfony check:security
+          composer audit
